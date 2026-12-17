@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Paso 3 · Cómo hacer el pitch a Spotify · LARRY</title>
+<meta name="description" content="Paso 3 del lanzamiento con LARRY: mandá tu tema a los editores de Spotify, con video y un generador del texto de 500 caracteres.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LARRY · Lanzamiento paso a paso">
+<meta property="og:title" content="Paso 3 · Cómo hacer el pitch a Spotify">
+<meta property="og:description" content="Paso a paso con video y generador del texto. Guía de LARRY.">
+<meta property="og:image" content="https://larryprog.github.io/Lanzamiento-Paso-a-Paso/videos/paso-3.jpg">
+<meta name="theme-color" content="#0d0d0d">
+<link rel="icon" href="../assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+/* generador */
+.gen{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.fl{display:block;font-size:13px;color:var(--mut);font-weight:600;margin:12px 0 4px}
+.fl:first-child{margin-top:0}
+.fl small{font-weight:500;color:var(--mut2)}
+.in{width:100%;min-height:44px;padding:9px 12px;border-radius:10px;border:1px solid var(--line2);background:#fbfbf9;font-weight:500}
+textarea.in{min-height:84px;resize:vertical;line-height:1.45}
+.in:focus{background:#fff;border-color:var(--acc);outline:none;box-shadow:0 0 0 3px var(--acc-soft)}
+.pick{display:flex;flex-wrap:wrap;gap:6px}
+.pick button{min-height:34px;padding:0 11px;border-radius:99px;border:1px solid var(--line2);background:#fff;font-size:13px;font-weight:600}
+.pick button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.outbox{position:sticky;top:74px}
+textarea.out{width:100%;min-height:250px;padding:14px;border-radius:12px;border:1px solid var(--line2);background:#fff;line-height:1.55;resize:vertical;font-size:15px}
+textarea.out:focus{border-color:var(--acc);outline:none;box-shadow:0 0 0 3px var(--acc-soft)}
+.meter{height:6px;background:#ecece7;border-radius:99px;overflow:hidden;margin:10px 0 6px}
+.meter i{display:block;height:100%;background:var(--ok);width:0;transition:width .2s}
+.meter.over i{background:var(--bad)}
+.ft{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.cnt{font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums}
+.cnt.over{color:var(--bad);font-weight:700}
+.btn{min-height:42px;padding:0 16px;border-radius:11px;border:1px solid var(--ink);background:var(--ink);color:#fff;font-weight:600;display:inline-flex;align-items:center;gap:6px;font-size:14px}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line2)}
+.btn.done{background:var(--ok);border-color:var(--ok)}
+.missing{font-size:13px;color:var(--warn);margin-top:8px}
+.edited{font-size:12px;color:var(--warn);background:var(--warn-soft);padding:2px 8px;border-radius:99px;font-weight:600}
+.note{font-size:13.5px;color:var(--mut);margin-top:10px}
+@media (max-width:760px){.gen{grid-template-columns:1fr}.outbox{position:static}}
+</style>
+</head>
+<body data-paso="3">
+<header class="top">
+  <a class="brand" href="../"><img src="../assets/logo-larry-blanco.png" alt="LARRY"><small>Lanzamiento paso a paso</small></a>
+  <div class="sp"></div>
+  <nav class="steps-nav" aria-label="Pasos">
+    <a href="../distrokid/"><b>1</b>DistroKid</a><a href="../spotify/"><b>2</b>Spotify for Artists</a><a href="../pitch/" class="on" aria-current="page"><b>3</b>Pitch</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="hero" style="margin-top:0">
+    <p class="kick"><img src="../assets/logo-spotify.svg" alt="">Paso 3 de 3</p>
+    <h1>Mandá tu tema a los <em>editores de Spotify.</em></h1>
+    <p>El pitch es el formulario que leen los editores de Spotify para elegir temas para sus playlists. Es gratis, se hace desde Spotify for Artists y, aunque no te elijan, <b>bien hecho te mete en el Release Radar</b> de tus seguidores el día que sale.</p>
+    <div class="vid">
+      <video controls playsinline preload="metadata" poster="../videos/paso-3.jpg">
+        <source src="../videos/paso-3.mp4" type="video/mp4">
+        <track kind="subtitles" src="../videos/paso-3.vtt" srclang="es" label="Español">
+      </video>
+      <div class="cap"><img src="../assets/logo-larry-blanco.png" alt="LARRY"><span>Video de LARRY · 3:26</span></div>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>Gratis</b><span>No se paga nada. Si alguien te cobra por «pitchear», no es esto.</span></div>
+      <div class="fact"><b>7 días</b><span>Mínimo antes de la salida. Ideal: 3 a 4 semanas antes.</span></div>
+      <div class="fact"><b>500</b><span>Caracteres para contar tu tema. Abajo te lo armo.</span></div>
+    </div>
+  </section>
+
+  <section id="antes">
+    <h2><span class="n">1</span>Antes de empezar</h2>
+    <p class="lead">Si falta algo de esta lista, el botón para hacer el pitch ni te aparece. Tocá cada punto para tildarlo.</p>
+    <div class="card">
+      <ul class="chk" id="chk">
+        <li data-c="1"><b>Tenés acceso a Spotify for Artists</b> con tu perfil reclamado (el <a href="../spotify/">Paso 2</a>).</li>
+        <li data-c="2"><b>El tema está subido a tu distribuidora</b> (DistroKid, ONErpm, CD Baby…) con <b>fecha de salida en el futuro</b>. Si lo subiste para «lo antes posible», no da tiempo.</li>
+        <li data-c="3"><b>Ya aparece en Spotify for Artists</b> como próximo lanzamiento. Suele tardar de 2 a 5 días después de subirlo.</li>
+        <li data-c="4"><b>No salió todavía.</b> Solo se puede pitchear música que aún no se publicó.</li>
+        <li data-c="5"><b>Tenés escrito tu texto</b> (lo armás en el paso 4 de esta página).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="cuando">
+    <h2><span class="n">2</span>Cuándo mandarlo</h2>
+    <p class="lead">Cuanto antes, mejor: los editores arman las playlists con semanas de anticipación.</p>
+    <div class="card">
+      <div class="tl">
+        <div class="hot"><b>4 semanas antes</b>Subís el tema a la distribuidora con fecha.</div>
+        <div class="hot"><b>3 semanas antes</b>Ya aparece: hacés el pitch. Es el momento ideal.</div>
+        <div><b>7 días antes</b>Último día para entrar en el Release Radar.</div>
+        <div class="late"><b>Menos de 7 días</b>Lo podés mandar, pero llega tarde.</div>
+      </div>
+      <p class="note">Se puede tener <b>un solo pitch abierto a la vez</b>. Si sacás un EP, elegí una canción: la más fuerte, no la que más te gusta a vos.</p>
+    </div>
+  </section>
+
+  <section id="paso">
+    <h2><span class="n">3</span>Paso a paso</h2>
+    <p class="lead">Desde la compu es más cómodo, pero en la app de Spotify for Artists también se puede.</p>
+    <div class="card">
+      <ol class="steps">
+        <li><b>Entrá a Spotify for Artists</b> y tocá <span class="path">① Música</span> en el menú de la izquierda y después la pestaña <span class="path">② Próximamente</span><span>En inglés figura como <i>Music → Upcoming</i>. Desde el celu, el menú está en las tres rayitas de arriba.</span>
+          <figure class="shot" data-z><img src="img/01-musica-proximamente.png" alt="Spotify for Artists: menú Música y pestaña Próximamente marcados en rojo" loading="lazy" width="774" height="485"><figcaption>Acá aparecen los temas que todavía no salieron.</figcaption></figure></li>
+        <li><b>En tu tema, mirá la columna <span class="path">③ Presentación para listas</span></b><span>Ahí aparece el botón para hacer el pitch (en inglés, <i>Pitch a song</i>). Si es un EP o álbum, elegís cuál canción.</span>
+          <figure class="shot" data-z><img src="img/02-presentacion-para-listas.png" alt="Columna Presentación para listas marcada en rojo" loading="lazy" width="1248" height="254"><figcaption>Si dice <b>«No se puede presentar»</b>, como en esta captura, es porque el tema ya salió, falta menos de una semana, no sos el artista principal o es una recopilación. Revisá la fecha en tu distribuidora.</figcaption></figure></li>
+        <li><b>Completá los datos del tema</b><span>Género, estilo, mood, instrumentos, idioma, de dónde sos. Abajo te explico cada uno.</span></li>
+        <li><b>Pegá tu texto en la descripción</b><span>Los 500 caracteres que armás con el generador de esta página.</span></li>
+        <li><b>Revisá todo y mandalo</b><span>Después de enviado <b>no se puede editar</b>. Leelo dos veces.</span></li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h3>Qué poner en cada campo</h3>
+      <div class="field"><b>Géneros</b><span>Hasta 3. Elegí los que de verdad suenan en el tema, no los que están de moda. Si dudás, fijate qué género tienen los artistas a los que más te parecés.</span></div>
+      <div class="field"><b>Estilos y subgéneros</b><span>Sé específico: «R&amp;B alternativo» le sirve más al editor que «pop». Así te mandan a la playlist correcta.</span></div>
+      <div class="field"><b>Mood</b><span>Cómo se siente: nocturna, de fiesta, triste, para manejar… Pensá en el momento del día en que alguien la pondría.</span></div>
+      <div class="field"><b>Instrumentos</b><span>Los que se escuchan de verdad (sintes, guitarra acústica, 808…).</span></div>
+      <div class="field"><b>Idioma y cultura</b><span>El idioma de la letra y de dónde sos. Le sirve al equipo de tu país para encontrarte.</span></div>
+      <div class="field"><b>Tipo de tema</b><span>Original, cover, remix, instrumental, en vivo. Marcá bien si es colaboración.</span></div>
+      <div class="field"><b>Descripción</b><span>Lo más importante. Qué es, cómo suena, de qué habla, para quién es y qué lo hace distinto. Lo armás abajo.</span></div>
+      <div class="field"><b>Promoción</b><span>Si te lo pregunta, contá lo que vas a hacer: reels, prensa, show de presentación, anuncios. Muestra que el tema no se queda quieto.</span></div>
+    </div>
+
+    <div class="cmp" style="margin-top:12px">
+      <div class="card bad"><span class="tag">Así no</span>
+        <q>Es mi nuevo tema, está buenísimo, espero que les guste y lo pongan en sus playlists!! 🔥🔥</q>
+        <small>No dice qué es, cómo suena ni para quién. El editor no tiene de dónde agarrarse.</small></div>
+      <div class="card good"><span class="tag">Así sí</span>
+        <q>«Madrugada» es un R&amp;B alternativo nocturno e íntimo. La escribí volviendo a casa a las 5 de la mañana después de cortar con alguien. Para quien escucha a Rels B y Nathy Peluso.</q>
+        <small>Género, sonido, historia y artistas parecidos en tres frases.</small></div>
+    </div>
+  </section>
+
+  <section id="generador">
+    <h2><span class="n">4</span>Armá tu texto</h2>
+    <p class="lead">Completá los datos y te armo la descripción. Se guarda solo en este navegador: nadie más lo ve.</p>
+    <div class="gen">
+      <div class="card" id="data">
+        <label class="fl" for="d_titulo">Nombre del tema</label><input class="in" id="d_titulo" data-k="titulo">
+        <label class="fl">Qué es</label><div class="pick" id="tipo"></div>
+        <label class="fl" for="d_genero">Género <small>· ej.: pop urbano, R&amp;B alternativo</small></label><input class="in" id="d_genero" data-k="genero">
+        <label class="fl" for="d_mood">Cómo suena, en 3 palabras <small>· ej.: nostálgica, nocturna, bailable</small></label><input class="in" id="d_mood" data-k="mood">
+        <label class="fl" for="d_parecidos">Artistas parecidos <small>· separados por coma</small></label><input class="in" id="d_parecidos" data-k="parecidos">
+        <label class="fl" for="d_historia">De qué habla y por qué la hiciste <small>· 2 o 3 frases, como a un amigo</small></label><textarea class="in" id="d_historia" data-k="historia"></textarea>
+        <label class="fl" for="d_frase">La frase de la letra que más pega</label><input class="in" id="d_frase" data-k="frase">
+        <label class="fl" for="d_nombre">Tu nombre artístico</label><input class="in" id="d_nombre" data-k="nombre">
+        <label class="fl" for="d_ciudad">De dónde sos</label><input class="in" id="d_ciudad" data-k="ciudad">
+        <label class="fl" for="d_logro">Lo mejor que te pasó hasta ahora <small>· un show, una playlist, un número</small></label><input class="in" id="d_logro" data-k="logro">
+        <div class="ft"><button class="btn ghost" id="bEj" type="button">Ver un ejemplo</button><button class="btn ghost" id="bClr" type="button">Borrar todo</button></div>
+      </div>
+      <div class="card outbox">
+        <h3>Tu descripción para Spotify</h3>
+        <textarea class="out" id="oT" spellcheck="true" aria-label="Texto del pitch"></textarea>
+        <div class="meter" id="meter"><i></i></div>
+        <div class="ft"><button class="btn" id="bCopy" type="button">Copiar</button><span id="edw"></span><span class="sp"></span><span class="cnt" id="cnt"></span></div>
+        <div class="missing" id="miss"></div>
+        <p class="note">Podés retocarlo a mano. Si te pasás de 500, sacá adjetivos antes que la historia.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="despues">
+    <h2><span class="n">5</span>Después de mandarlo</h2>
+    <div class="grid2">
+      <div class="card"><h3>📻 Release Radar</h3><p>Si lo mandaste 7 días antes o más, el tema les aparece a tus seguidores en su Release Radar el viernes que sale. Por eso conviene que la gente <b>te siga</b> en Spotify, no solo que te escuche.</p></div>
+      <div class="card"><h3>🤫 No te avisan si no entra</h3><p>Spotify no contesta. Si te eligen, lo ves en Spotify for Artists, en las fuentes de escucha («playlists editoriales»), la semana que sale.</p></div>
+      <div class="card"><h3>📈 Lo que más pesa</h3><p>Los primeros días cuentan: guardados, gente que la agrega a sus playlists y que la escucha entera. Empujá el tema con tus reels e historias esa semana.</p></div>
+      <div class="card"><h3>🔁 Hacelo con cada tema</h3><p>Que no entre una vez no dice nada. Los editores ven tu historial: artistas que lanzan seguido y con pitch bien hecho tienen más chances.</p></div>
+    </div>
+  </section>
+
+    <nav class="next" aria-label="Pasos">
+    <a href="../spotify/"><small>← Paso 2</small><b>Reclamá tu perfil de Spotify</b></a>
+    <a class="fw" href="../"><small>Listo · Volver al inicio</small><b>Los 3 pasos</b></a>
+  </nav>
+
+  <div class="cta">
+    <img src="../assets/logo-larry-blanco.png" alt="LARRY">
+    <div>
+      <h2>¿Querés que LARRY te ayude con el lanzamiento?</h2>
+      <p>Esto es una parte. Producción, mezcla, master y la estrategia de los 20 días antes de que salga: lo armamos juntos.</p>
+      <a class="btn" href="https://instagram.com/larry.prod" target="_blank" rel="noopener">Escribile a LARRY · @larry.prod</a>
+    </div>
+  </div>
+  <div id="zoom" role="dialog" aria-label="Imagen ampliada"><img alt=""></div>
+  <footer><img src="../assets/logo-larry-negro.png" alt="LARRY">Guía de LARRY · Prod · Mix · Master · @larry.prod<br>Spotify y Spotify for Artists son marcas de Spotify AB. Esta página no es de Spotify.</footer>
+</main>
+
+<script>
+(function () {
+  const $ = s => document.querySelector(s);
+  const KEY = 'larry-pitch-spotify-v1';
+  const TIPOS = { single: 'single', colab: 'colaboración', acustico: 'versión acústica', remix: 'remix', ep: 'tema de mi EP', album: 'tema de mi álbum' };
+  let S = { d: {}, ed: null, chk: {} };
+  try { S = Object.assign(S, JSON.parse(localStorage.getItem(KEY)) || {}); S.d = S.d || {}; S.chk = S.chk || {}; } catch (e) {}
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+
+  const v = k => { const s = String(S.d[k] || '').trim(); return k === 'parecidos' ? s.split(/\s*,\s*/).filter(Boolean).join(', ').replace(/, ([^,]*)$/, ' y $1') : s; };
+  const punto = s => s && !/[.!?…»"]$/.test(s) ? s + '.' : s;
+  const tipo = () => TIPOS[S.d.tipo] || 'single';
+  const un = () => ({ 'colaboración': 'una', 'versión acústica': 'una' }[tipo()] || 'un');
+  const tit = () => v('titulo') ? '«' + v('titulo') + '»' : '«el tema»';
+  const gen = () => [
+    tit() + ' es ' + un() + ' ' + tipo() + (v('genero') ? ' de ' + v('genero') : '') + (v('mood') ? ': ' + v('mood') : '') + '.',
+    punto(v('historia')),
+    v('parecidos') ? 'Para quien escucha a ' + v('parecidos') + '.' : '',
+    v('frase') ? 'La línea que la resume: «' + v('frase') + '».' : '',
+    v('nombre') ? v('nombre') + (v('ciudad') ? ', desde ' + v('ciudad') : '') + (v('logro') ? '. ' + punto(v('logro')) : '.') : '',
+  ].filter(Boolean).join(' ');
+
+  function renderTipo() {
+    $('#tipo').innerHTML = Object.keys(TIPOS).map(t => '<button type="button" data-v="' + t + '" class="' + ((S.d.tipo || 'single') === t ? 'on' : '') + '">' + TIPOS[t].replace(/^tema de mi /, '') + '</button>').join('');
+  }
+  function fill() { document.querySelectorAll('[data-k]').forEach(el => el.value = S.d[el.dataset.k] || ''); renderTipo(); }
+  function out(keepText) {
+    const ta = $('#oT');
+    if (!keepText) ta.value = S.ed != null ? S.ed : gen();
+    const n = ta.value.length, over = n > 500;
+    $('#cnt').textContent = n + ' / 500 caracteres';
+    $('#cnt').classList.toggle('over', over);
+    $('#meter').classList.toggle('over', over);
+    $('#meter i').style.width = Math.min(100, n / 5) + '%';
+    const need = [['titulo', 'el nombre del tema'], ['genero', 'el género'], ['historia', 'de qué habla'], ['parecidos', 'artistas parecidos']].filter(x => !v(x[0])).map(x => x[1]);
+    $('#miss').textContent = need.length ? 'Para que quede mejor, completá: ' + need.join(', ') + '.' : '';
+    $('#edw').innerHTML = S.ed != null ? '<span class="edited">Lo editaste a mano</span> <button class="btn ghost" id="bReset" type="button">Volver al automático</button>' : '';
+  }
+  function chk() { document.querySelectorAll('#chk li').forEach(li => li.classList.toggle('ok', !!S.chk[li.dataset.c])); }
+
+  document.addEventListener('input', e => {
+    const t = e.target;
+    if (t.dataset.k) { S.d[t.dataset.k] = t.value; save(); out(S.ed != null); if (S.ed == null) out(); }
+    if (t.id === 'oT') { S.ed = t.value; save(); out(true); }
+  });
+  document.addEventListener('click', async e => {
+    const z = e.target.closest('[data-z]'); if (z) { const i = z.querySelector('img'); $('#zoom img').src = i.src; $('#zoom img').alt = i.alt; $('#zoom').classList.add('on'); return; }
+    if (e.target.closest('#zoom')) { $('#zoom').classList.remove('on'); return; }
+    const li = e.target.closest('#chk li'); if (li) { S.chk[li.dataset.c] = !S.chk[li.dataset.c]; save(); chk(); return; }
+    const pk = e.target.closest('#tipo button'); if (pk) { S.d.tipo = pk.dataset.v; save(); renderTipo(); out(); return; }
+    if (e.target.id === 'bReset') { S.ed = null; save(); out(); }
+    if (e.target.id === 'bEj') {
+      S.d = { titulo: 'Madrugada', tipo: 'colab', genero: 'R&B alternativo', mood: 'nocturna, íntima, bailable', parecidos: 'Rels B, Nathy Peluso, Feid',
+        historia: 'La escribí volviendo a casa a las 5 de la mañana después de cortar con alguien. Habla de esa hora en la que todavía no sabés si estás bien o no.',
+        frase: 'Si la noche se acaba, que se acabe conmigo', nombre: 'Lía Mar', ciudad: 'Palma de Mallorca', logro: 'Llenó la Sala Rex con 300 personas' };
+      S.ed = null; save(); fill(); out();
+    }
+    if (e.target.id === 'bClr') { if (!confirm('¿Borrar todos los datos del formulario?')) return; S.d = {}; S.ed = null; save(); fill(); out(); }
+    if (e.target.id === 'bCopy') {
+      const b = e.target;
+      try { await navigator.clipboard.writeText($('#oT').value); } catch (err) { $('#oT').select(); document.execCommand('copy'); }
+      b.textContent = 'Copiado ✓'; b.classList.add('done'); setTimeout(() => { b.textContent = 'Copiar'; b.classList.remove('done'); }, 1600);
+    }
+  });
+
+  fill(); out(); chk();
+})();
+</script>
+</body>
+</html>
